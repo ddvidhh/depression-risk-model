@@ -1,0 +1,8 @@
+{
+  "life_mean": 20.6431,
+  "life_std": 5.771,
+  "sleep_mean": 7.1048,
+  "sleep_std": 3.3656,
+  "feature_names": ["life_z", "sleep_z", "family", "qi", "lung"],
+  "label_rule": "depression = (HAMD17 >= 8)"
+}
